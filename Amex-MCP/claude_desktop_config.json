@@ -1,0 +1,25 @@
+{
+  "_comment": "Add the 'amex-gold' block to your Claude Desktop config at ~/Library/Application Support/Claude/claude_desktop_config.json",
+  "_instructions": [
+    "1. Copy the 'mcpServers' block below",
+    "2. Open: ~/Library/Application Support/Claude/claude_desktop_config.json",
+    "3. Merge it into your existing config (or create the file if it doesn't exist)",
+    "4. Replace YOUR_MCP_API_KEY_HERE with the MCP_API_KEY value from your .env file",
+    "5. Restart Claude Desktop"
+  ],
+  "mcpServers": {
+    "amex-gold": {
+      "command": "/Users/krivichabra/Amex-MCP/venv/bin/python",
+      "args": ["/Users/krivichabra/Amex-MCP/server.py"],
+      "env": {
+        "MCP_API_KEY": "YOUR_MCP_API_KEY_HERE",
+        "DEV_MODE": "false",
+        "PLAID_CLIENT_ID": "YOUR_PLAID_CLIENT_ID",
+        "PLAID_SECRET": "YOUR_PLAID_SANDBOX_SECRET",
+        "PLAID_ENV": "sandbox",
+        "PLAID_ACCESS_TOKEN": "YOUR_PLAID_ACCESS_TOKEN",
+        "GOOGLE_PLACES_API_KEY": "YOUR_GOOGLE_PLACES_API_KEY"
+      }
+    }
+  }
+}
